@@ -5,3 +5,5 @@
 
 # Betboom.ru
 DOMAIN-KEYWORD,betboom
+# 实时比分 WebSocket（445 端口直连超时，必须走代理）
+DOMAIN,grid.sporthub.bet

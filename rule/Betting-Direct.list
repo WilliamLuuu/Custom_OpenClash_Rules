@@ -89,8 +89,13 @@ DOMAIN-SUFFIX,bovrwp00g.com
 DOMAIN-SUFFIX,plm7381.com
   
 # Betboom.ru
-DOMAIN-KEYWORD,sporthub
-DOMAIN,grid.sporthub.bet
+DOMAIN,sporthub.bet
+DOMAIN,sportbook.sporthub.bet
+DOMAIN,static.sporthub.bet
+DOMAIN,liveinfo.sporthub.bet
+DOMAIN,grid-widgets-cdn.sporthub.bet
+DOMAIN,grid-cdn.sporthub.bet
+DOMAIN,ru-telemetry.sporthub.bet
   
   
 # Raybet雷竞技
